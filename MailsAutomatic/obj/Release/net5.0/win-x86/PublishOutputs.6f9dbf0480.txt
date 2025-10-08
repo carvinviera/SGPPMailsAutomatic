@@ -1,0 +1,11 @@
+D:\S\SGPPMailsAutomatic\MailsAutomatic\obj\Release\net5.0\win-x86\PubTmp\Out\appsettings.Development.json
+D:\S\SGPPMailsAutomatic\MailsAutomatic\obj\Release\net5.0\win-x86\PubTmp\Out\appsettings.json
+D:\S\SGPPMailsAutomatic\MailsAutomatic\obj\Release\net5.0\win-x86\PubTmp\Out\MailsAutomatic.pdb
+D:\S\SGPPMailsAutomatic\MailsAutomatic\obj\Release\net5.0\win-x86\PubTmp\Out\clrcompression.dll
+D:\S\SGPPMailsAutomatic\MailsAutomatic\obj\Release\net5.0\win-x86\PubTmp\Out\clrjit.dll
+D:\S\SGPPMailsAutomatic\MailsAutomatic\obj\Release\net5.0\win-x86\PubTmp\Out\coreclr.dll
+D:\S\SGPPMailsAutomatic\MailsAutomatic\obj\Release\net5.0\win-x86\PubTmp\Out\mscordaccore.dll
+D:\S\SGPPMailsAutomatic\MailsAutomatic\obj\Release\net5.0\win-x86\PubTmp\Out\aspnetcorev2_inprocess.dll
+D:\S\SGPPMailsAutomatic\MailsAutomatic\obj\Release\net5.0\win-x86\PubTmp\Out\Microsoft.Data.SqlClient.SNI.dll
+D:\S\SGPPMailsAutomatic\MailsAutomatic\obj\Release\net5.0\win-x86\PubTmp\Out\Microsoft.Data.SqlClient.SNI.pdb
+D:\S\SGPPMailsAutomatic\MailsAutomatic\obj\Release\net5.0\win-x86\PubTmp\Out\MailsAutomatic.exe

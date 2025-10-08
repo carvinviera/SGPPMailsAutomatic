@@ -1,0 +1,10 @@
+{
+  "runtimeOptions": {
+    "additionalProbingPaths": [
+      "C:\\Users\\Viera Sarmiento\\.dotnet\\store\\|arch|\\|tfm|",
+      "C:\\Users\\Viera Sarmiento\\.nuget\\packages",
+      "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+      "D:\\Archivos de Programa (D)\\dotnet\\sdk\\NuGetFallbackFolder"
+    ]
+  }
+}
